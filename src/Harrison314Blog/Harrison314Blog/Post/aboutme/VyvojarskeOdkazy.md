@@ -7,6 +7,8 @@ Description: Odkazy na moju tvorbu na iných weboch, ktoré sa týkajú vývoja.
 
 Odkazy na moje miniblogy na iných strańkach, ide hľavne o zaujímavé linky so sveta dotnetu, na ktoré som narazil.
 
+* [Zaujímavé linky #23](https://vyvojari.dev/t/zaujimave-linky-23/1011) (14.11.2026)
+* [Zaujímavé linky #22](https://vyvojari.dev/t/zaujimave-linky-22/988/3) (24.7.2026)
 * [Zaujímavé linky #21](https://vyvojari.dev/t/zuajimave-linky-21/974) (21.5.2026)
 * [Zaujímavé linky #20](https://vyvojari.dev/t/zaujimave-linky-20/954) (28.2.2026)
 * [Zaujímavé linky #19](https://vyvojari.dev/t/zaujimave-linky-19/927) (7.11.2025)
